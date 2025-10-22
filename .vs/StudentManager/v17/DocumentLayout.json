@@ -1,0 +1,223 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tinab\\source\\repos\\miniprojectthuctap\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B7A0512C-FF92-471E-A6F3-84F230B1AA55}|StudentManager.Api.csproj|c:\\users\\tinab\\source\\repos\\miniprojectthuctap\\gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{B7A0512C-FF92-471E-A6F3-84F230B1AA55}|StudentManager.Api.csproj|solutionrelative:gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B869CC9-B82A-472E-8046-5D1EB1F1479D}|..\\StudentManager.Web\\StudentManager.Web.csproj|c:\\users\\tinab\\source\\repos\\studentmanager.web\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7A0512C-FF92-471E-A6F3-84F230B1AA55}|StudentManager.Api.csproj|c:\\users\\tinab\\source\\repos\\miniprojectthuctap\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7A0512C-FF92-471E-A6F3-84F230B1AA55}|StudentManager.Api.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16EAC54D-5F0F-4673-BF17-32FA1D256F86}|..\\StudentManager.Infrastructure\\StudentManager.Infrastructure.csproj|c:\\users\\tinab\\source\\repos\\studentmanager.infrastructure\\dbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16EAC54D-5F0F-4673-BF17-32FA1D256F86}|..\\StudentManager.Infrastructure\\StudentManager.Infrastructure.csproj|c:\\users\\tinab\\source\\repos\\studentmanager.infrastructure\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17FA1C69-E927-4032-8B61-824A926DFDC9}|..\\StudentManager.Application\\StudentManager.Application.csproj|c:\\users\\tinab\\source\\repos\\studentmanager.application\\updatestudentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B76FDFCC-FE66-4C9B-928B-F1E9736E2F68}|..\\StudentManager.Domain\\StudentManager.Domain.csproj|c:\\users\\tinab\\source\\repos\\studentmanager.domain\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17FA1C69-E927-4032-8B61-824A926DFDC9}|..\\StudentManager.Application\\StudentManager.Application.csproj|c:\\users\\tinab\\source\\repos\\studentmanager.application\\iappdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17FA1C69-E927-4032-8B61-824A926DFDC9}|..\\StudentManager.Application\\StudentManager.Application.csproj|c:\\users\\tinab\\source\\repos\\studentmanager.application\\getstudentsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17FA1C69-E927-4032-8B61-824A926DFDC9}|..\\StudentManager.Application\\StudentManager.Application.csproj|c:\\users\\tinab\\source\\repos\\studentmanager.application\\deletestudentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17FA1C69-E927-4032-8B61-824A926DFDC9}|..\\StudentManager.Application\\StudentManager.Application.csproj|c:\\users\\tinab\\source\\repos\\studentmanager.application\\getstudentbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17FA1C69-E927-4032-8B61-824A926DFDC9}|..\\StudentManager.Application\\StudentManager.Application.csproj|c:\\users\\tinab\\source\\repos\\studentmanager.application\\createstudentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16EAC54D-5F0F-4673-BF17-32FA1D256F86}|..\\StudentManager.Infrastructure\\StudentManager.Infrastructure.csproj|c:\\users\\tinab\\source\\repos\\studentmanager.infrastructure\\migrations\\20251022202009_initialcreateclean.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "gitignore",
+              "DocumentMoniker": "C:\\Users\\tinab\\source\\repos\\miniprojectthuctap\\gitignore",
+              "RelativeDocumentMoniker": "gitignore",
+              "ToolTip": "C:\\Users\\tinab\\source\\repos\\miniprojectthuctap\\gitignore",
+              "RelativeToolTip": "gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-22T20:56:59.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Home.razor",
+              "DocumentMoniker": "C:\\Users\\tinab\\source\\repos\\StudentManager.Web\\Components\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "..\\StudentManager.Web\\Components\\Pages\\Home.razor",
+              "ToolTip": "C:\\Users\\tinab\\source\\repos\\StudentManager.Web\\Components\\Pages\\Home.razor",
+              "RelativeToolTip": "..\\StudentManager.Web\\Components\\Pages\\Home.razor",
+              "ViewState": "AgIAACIAAAAAAAAAAAAAACoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T20:34:07.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20251022202009_InitialCreateClean.cs",
+              "DocumentMoniker": "C:\\Users\\tinab\\source\\repos\\StudentManager.Infrastructure\\Migrations\\20251022202009_InitialCreateClean.cs",
+              "RelativeDocumentMoniker": "..\\StudentManager.Infrastructure\\Migrations\\20251022202009_InitialCreateClean.cs",
+              "ToolTip": "C:\\Users\\tinab\\source\\repos\\StudentManager.Infrastructure\\Migrations\\20251022202009_InitialCreateClean.cs",
+              "RelativeToolTip": "..\\StudentManager.Infrastructure\\Migrations\\20251022202009_InitialCreateClean.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T20:20:09.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DbContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\tinab\\source\\repos\\StudentManager.Infrastructure\\DbContextFactory.cs",
+              "RelativeDocumentMoniker": "..\\StudentManager.Infrastructure\\DbContextFactory.cs",
+              "ToolTip": "C:\\Users\\tinab\\source\\repos\\StudentManager.Infrastructure\\DbContextFactory.cs",
+              "RelativeToolTip": "..\\StudentManager.Infrastructure\\DbContextFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T20:11:05.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\tinab\\source\\repos\\StudentManager.Infrastructure\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "..\\StudentManager.Infrastructure\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\tinab\\source\\repos\\StudentManager.Infrastructure\\AppDbContext.cs",
+              "RelativeToolTip": "..\\StudentManager.Infrastructure\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T20:08:51.871Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\tinab\\source\\repos\\miniprojectthuctap\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\tinab\\source\\repos\\miniprojectthuctap\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAAEMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T20:00:24.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DeleteStudentCommand.cs",
+              "DocumentMoniker": "C:\\Users\\tinab\\source\\repos\\StudentManager.Application\\DeleteStudentCommand.cs",
+              "RelativeDocumentMoniker": "..\\StudentManager.Application\\DeleteStudentCommand.cs",
+              "ToolTip": "C:\\Users\\tinab\\source\\repos\\StudentManager.Application\\DeleteStudentCommand.cs",
+              "RelativeToolTip": "..\\StudentManager.Application\\DeleteStudentCommand.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAADwvyMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T19:54:52.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UpdateStudentCommand.cs",
+              "DocumentMoniker": "C:\\Users\\tinab\\source\\repos\\StudentManager.Application\\UpdateStudentCommand.cs",
+              "RelativeDocumentMoniker": "..\\StudentManager.Application\\UpdateStudentCommand.cs",
+              "ToolTip": "C:\\Users\\tinab\\source\\repos\\StudentManager.Application\\UpdateStudentCommand.cs",
+              "RelativeToolTip": "..\\StudentManager.Application\\UpdateStudentCommand.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAwwB4AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T19:54:07.109Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GetStudentsQuery.cs",
+              "DocumentMoniker": "C:\\Users\\tinab\\source\\repos\\StudentManager.Application\\GetStudentsQuery.cs",
+              "RelativeDocumentMoniker": "..\\StudentManager.Application\\GetStudentsQuery.cs",
+              "ToolTip": "C:\\Users\\tinab\\source\\repos\\StudentManager.Application\\GetStudentsQuery.cs",
+              "RelativeToolTip": "..\\StudentManager.Application\\GetStudentsQuery.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAowBgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T19:07:03.296Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IAppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\tinab\\source\\repos\\StudentManager.Application\\IAppDbContext.cs",
+              "RelativeDocumentMoniker": "..\\StudentManager.Application\\IAppDbContext.cs",
+              "ToolTip": "C:\\Users\\tinab\\source\\repos\\StudentManager.Application\\IAppDbContext.cs",
+              "RelativeToolTip": "..\\StudentManager.Application\\IAppDbContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T19:03:09.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\tinab\\source\\repos\\StudentManager.Domain\\Student.cs",
+              "RelativeDocumentMoniker": "..\\StudentManager.Domain\\Student.cs",
+              "ToolTip": "C:\\Users\\tinab\\source\\repos\\StudentManager.Domain\\Student.cs",
+              "RelativeToolTip": "..\\StudentManager.Domain\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T19:04:56.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "GetStudentByIdQuery.cs",
+              "DocumentMoniker": "C:\\Users\\tinab\\source\\repos\\StudentManager.Application\\GetStudentByIdQuery.cs",
+              "RelativeDocumentMoniker": "..\\StudentManager.Application\\GetStudentByIdQuery.cs",
+              "ToolTip": "C:\\Users\\tinab\\source\\repos\\StudentManager.Application\\GetStudentByIdQuery.cs",
+              "RelativeToolTip": "..\\StudentManager.Application\\GetStudentByIdQuery.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAwwBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T19:53:11.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CreateStudentCommand.cs",
+              "DocumentMoniker": "C:\\Users\\tinab\\source\\repos\\StudentManager.Application\\CreateStudentCommand.cs",
+              "RelativeDocumentMoniker": "..\\StudentManager.Application\\CreateStudentCommand.cs",
+              "ToolTip": "C:\\Users\\tinab\\source\\repos\\StudentManager.Application\\CreateStudentCommand.cs",
+              "RelativeToolTip": "..\\StudentManager.Application\\CreateStudentCommand.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAwwCYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T19:07:54.91Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

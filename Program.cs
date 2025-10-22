@@ -1,90 +1,88 @@
-﻿using Microsoft.EntityFrameworkCore;
-using StudentManager.Api;
+﻿using MediatR;
+using Microsoft.EntityFrameworkCore;
+using StudentManager.Application.Interfaces;
+using StudentManager.Application.Students.Commands; // Using CQRS
+using StudentManager.Application.Students.Queries;  // Using CQRS
+using StudentManager.Infrastructure.Persistence; // Using Infrastructure
 
 var builder = WebApplication.CreateBuilder(args);
 
-// --- 1. Thêm các services vào container ---
+// --- 1. ĐĂNG KÝ DỊCH VỤ (Dependency Injection) ---
 
-// Thêm DbContext
+// Đăng ký EF Core và DbContext
 builder.Services.AddDbContext<AppDbContext>(options =>
     options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
 
-// Thêm services cho Swagger
+// Quan trọng: Đăng ký interface và implementation
+// Khi Application cần IAppDbContext, nó sẽ được cung cấp AppDbContext
+builder.Services.AddScoped<IAppDbContext, AppDbContext>();
+
+// Đăng ký MediatR
+// Nó sẽ tự động quét tất cả các Handler trong project Application
+builder.Services.AddMediatR(cfg =>
+    cfg.RegisterServicesFromAssembly(typeof(GetStudentsQuery).Assembly));
+
+// Đăng ký Swagger, CORS (giữ nguyên như cũ)
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
+builder.Services.AddCors(options => { /* ... cấu hình CORS ... */ });
 
-// Thêm cấu hình CORS
-var MyAllowSpecificOrigins = "_myAllowSpecificOrigins";
-builder.Services.AddCors(options =>
-{
-    options.AddPolicy(name: MyAllowSpecificOrigins,
-                      policy =>
-                      {
-                          // Đảm bảo URL này là đúng của project Web
-                          policy.WithOrigins("https://localhost:7250")
-                                .AllowAnyHeader()
-                                .AllowAnyMethod();
-                      });
-});
-
-// --- KẾT THÚC PHẦN SERVICES ---
+// --- KẾT THÚC ĐĂNG KÝ DỊCH VỤ ---
 
 var app = builder.Build();
 
-// --- 2. Cấu hình HTTP request pipeline ---
-
-// Sử dụng Swagger chỉ trong môi trường development
+// --- 2. CẤU HÌNH PIPELINE (giữ nguyên) ---
 if (app.Environment.IsDevelopment())
 {
     app.UseSwagger();
     app.UseSwaggerUI();
 }
-
 app.UseHttpsRedirection();
+app.UseCors(/*...*/);
 
-// Sử dụng CORS
-app.UseCors(MyAllowSpecificOrigins);
-
-// --- Định nghĩa các API Endpoints ---
-app.MapGet("/api/students", async (AppDbContext db) =>
-    await db.Student.ToListAsync());
-
-app.MapGet("/api/students/{id:int}", async (int id, AppDbContext db) =>
-    await db.Student.FindAsync(id) is Student student
-        ? Results.Ok(student)
-        : Results.NotFound());
-
-app.MapPost("/api/students", async (Student student, AppDbContext db) =>
+// --- ĐIỀU HƯỚNG ENDPOINTS 
+app.MapGet("/api/students", async (IMediator mediator) =>
 {
-    db.Student.Add(student);
-    await db.SaveChangesAsync();
-    return Results.Created($"/api/students/{student.Id}", student);
+    // Gửi Query đến Handler tương ứng
+    var students = await mediator.Send(new GetStudentsQuery());
+    return Results.Ok(students);
 });
 
-app.MapPut("/api/students/{id:int}", async (int id, Student inputStudent, AppDbContext db) =>
+app.MapPost("/api/students", async (CreateStudentCommand command, IMediator mediator) =>
 {
-    var student = await db.Student.FindAsync(id);
-    if (student is null) return Results.NotFound();
+    // Gửi Command đến Handler
+    // Model binding sẽ tự động map JSON body vào object 'command'
+    var studentId = await mediator.Send(command);
+    return Results.Created($"/api/students/{studentId}", studentId);
+});
 
-    student.FirstName = inputStudent.FirstName;
-    student.LastName = inputStudent.LastName;
-    student.Email = inputStudent.Email;
-    student.DateOfBirth = inputStudent.DateOfBirth;
-
-    await db.SaveChangesAsync();
+app.MapDelete("/api/students/{id:int}", async (int id, IMediator mediator) =>
+{
+    var command = new DeleteStudentCommand { Id = id };
+    await mediator.Send(command);
     return Results.NoContent();
 });
-
-app.MapDelete("/api/students/{id:int}", async (int id, AppDbContext db) =>
+app.MapGet("/api/students/{id:int}", async (int id, IMediator mediator) =>
 {
-    if (await db.Student.FindAsync(id) is Student student)
-    {
-        db.Student.Remove(student);
-        await db.SaveChangesAsync();
-        return Results.Ok(student);
-    }
-    return Results.NotFound();
+    var query = new GetStudentByIdQuery { Id = id };
+    var student = await mediator.Send(query);
+
+    return student is not null ? Results.Ok(student) : Results.NotFound();
 });
-// --- KẾT THÚC API ENDPOINTS ---
+
+// Endpoint cho Update (PUT)
+app.MapPut("/api/students/{id:int}",
+    async (int id, UpdateStudentCommand command, IMediator mediator) =>
+    {
+        // Đảm bảo ID từ route khớp với ID trong body
+        if (id != command.Id)
+        {
+            return Results.BadRequest("ID không khớp.");
+        }
+
+        await mediator.Send(command);
+        return Results.NoContent(); // HTTP 204 No Content là chuẩn cho PUT/Update
+    });
+// --- KẾT THÚC ENDPOINTS ---
 
 app.Run();

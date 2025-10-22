@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("StudentManager.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2d6418184542e5b3e5b688184e57bc1715e4850b")]
 [assembly: System.Reflection.AssemblyProductAttribute("StudentManager.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("StudentManager.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
