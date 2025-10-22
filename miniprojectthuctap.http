@@ -1,0 +1,6 @@
+@miniprojectthuctap_HostAddress = http://localhost:5219
+
+GET {{miniprojectthuctap_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
